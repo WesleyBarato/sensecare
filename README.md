@@ -79,7 +79,7 @@ O foco do desenvolvimento segue a seguinte ordem de prioridade (Lean Inception):
 
 ## 💻 Como Rodar o Projeto
 
-*(Preencher esta seção com os comandos de instalação)*
+*(Dados futuros...)*
 
 1. Clone o repositório
 2. Instale as dependências: `npm install`
